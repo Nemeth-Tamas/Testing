@@ -1,4 +1,4 @@
-//! CRC-32 (IEEE 802.3): reflected, polynomial 0xEDB8320, table driven.
+//! CRC-32 (IEEE 802.3): reflected, polynomial 0xEDB88320, table driven.
 
 const POLY: u32 = 0xEDB8_8320;
 

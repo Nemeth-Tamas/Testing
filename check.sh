@@ -4,7 +4,7 @@ set -uo pipefail
 cd "$(dirname "$0")"
 failed=0
 step() {
-    local name = $1
+    local name=$1
     shift
     if "$@" > /dev/null 2>&1; then
         printf 'PASS %s\n' "$name"
